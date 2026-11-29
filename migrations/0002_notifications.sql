@@ -1,0 +1,1 @@
+CREATE TABLE group_notifications (id bigserial PRIMARY KEY, received_at timestamptz NOT NULL DEFAULT now(), message text NOT NULL, event_id text UNIQUE)

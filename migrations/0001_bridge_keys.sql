@@ -1,0 +1,1 @@
+CREATE TABLE bridge_keys (purpose text PRIMARY KEY, token text NOT NULL)
